@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>RPS</title>
+        <link rel = "stylesheet" href = "RPS.css"/>
+    </head>
+    <body>
+        <div id = "canva">
+            <h3>Rock Paper Scissors</h3>
+
+            <div id = "btn-design">
+                <button id = "rock" class="choice"><img src = "rock.png" class = "icon"></button>
+                <button id = "paper" class="choice"><img src = "paper.png" class = "icon"></button>
+                <button id = "scissors" class="choice"><img src = "scissor.png" class = "icon"></button>
+            </div>
+
+            <div id = "result">
+                <p id = "user-score">WINS: 0</p>
+                <p id = "computer-score">LOSSES: 0</p>
+                <p id = "draw-score">DRAWS: 0</p>
+                <p id = "final-result"></p>
+            </div>
+            
+            <button id = "reset" class = "choice">RESET GAME</button>
+            <!--this links external javascript code to the html file -->
+            <script src = "RPS.js"></script>
+        </div>
+    </body>
+</html>
